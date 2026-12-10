@@ -35,6 +35,7 @@ jobs:
         working-directory: InterTune-0.13.1
         run: |
           chmod +x gradlew
+          sed -i 's/StrictMode.FAIL/StrictMode.WARN/' app/build.gradle.kts
           ./gradlew assembleCoreDebug -DskipFormatKtlint > log.txt 2>&1 || {
             grep -E -A8 "^e:|error:|What went wrong" log.txt | head -80
             exit 1

@@ -44,4 +44,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: InterTune-arm64
-          path: InterTune-0.13.1/app/build/outputs/apk/core/debug/*.apk
+          path: InterTune-0.13.1/app/build/outputs/apk/core/debug/*.apk 
